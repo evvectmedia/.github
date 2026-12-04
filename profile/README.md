@@ -9,13 +9,13 @@ Evvect Media builds the software a radio station runs on: playout, sound process
 
 Everything that makes the sound runs on your own studio PCs, so nothing outside the studio can take a station off air. Broadcast, the server your listeners reach, and Media Control run on your own Linux server today. We will run them for you on Evvect Cloud once it opens.
 
-### The modules
+### The products
 
 <table>
   <thead>
     <tr>
       <th width="64"></th>
-      <th align="left">Module</th>
+      <th align="left">Product</th>
       <th align="left">Runs on</th>
     </tr>
   </thead>
@@ -50,6 +50,21 @@ Everything that makes the sound runs on your own studio PCs, so nothing outside 
       <td><b>Evvect Media Control</b><br>Every station and PC on one screen.</td>
       <td>Your own Linux server<br>(Evvect Cloud when it opens)</td>
     </tr>
+    <tr>
+      <td width="64"><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/cloud.svg" width="48" height="48" alt=""></td>
+      <td><b>Evvect Cloud</b><br>We run Broadcast and Media Control for you, on your own domain.</td>
+      <td>We host it, once it opens</td>
+    </tr>
+    <tr>
+      <td width="64"><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/remote.svg" width="48" height="48" alt=""></td>
+      <td><b>Evvect Remote</b><br>Runs your Evvect studio from your phone or laptop, wherever you are.</td>
+      <td>Your phone or laptop</td>
+    </tr>
+    <tr>
+      <td width="64"><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/audio.svg" width="48" height="48" alt=""></td>
+      <td><b>Evvect Audio</b><br>Routes and mixes game, chat, music and your mic into separate mixes for your headphones and your stream. A separate product from the Audio Processor, not part of the broadcast chain.</td>
+      <td>Your Windows PC</td>
+    </tr>
   </tbody>
 </table>
 
@@ -61,25 +76,6 @@ Everything that makes the sound runs on your own studio PCs, so nothing outside 
 </picture>
 
 Playout feeds the Audio Processor on the same PC. Station Agent carries the finished sound to Broadcast and reports each PC's status to Media Control. Visual follows Playout and puts the song's own video on screen in time with the air.
-
-### Also on the way
-
-<table>
-  <tbody>
-    <tr>
-      <td width="64"><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/audio.svg" width="48" height="48" alt=""></td>
-      <td><b>Evvect Audio</b><br>A Windows app that routes and mixes game, chat, music and microphone into separate mixes for your headphones and your stream. In development. It is a separate product from the Evvect Audio Processor and is not part of the broadcast chain.</td>
-    </tr>
-    <tr>
-      <td></td>
-      <td><b>Evvect Remote</b><br>Control your Evvect machines from outside the studio. In development.</td>
-    </tr>
-    <tr>
-      <td></td>
-      <td><b>Evvect Cloud</b><br>We run Broadcast and Media Control for you, on your own domain. In development.</td>
-    </tr>
-  </tbody>
-</table>
 
 ### Book a demo
 
