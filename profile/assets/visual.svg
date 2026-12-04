@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-<title>Evvect Visual</title>
-<rect x="0.5" y="0.5" width="47" height="47" rx="10.5" fill="#1A1E25" stroke="#2C323C"/>
-<g stroke-linecap="butt" stroke-linejoin="miter">
-<path d="M13.57 17.74H31.3C33.03 17.74 34.43 19.14 34.43 20.87V32.35C34.43 34.08 33.03 35.48 31.3 35.48H13.57C11.84 35.48 10.43 34.08 10.43 32.35V20.87C10.43 19.14 11.84 17.74 13.57 17.74Z" stroke="#FF8A3D" stroke-width="3.39"/>
-<path d="M24.52 28.17H15.13C14.55 28.17 14.09 28.64 14.09 29.22V30.78C14.09 31.36 14.55 31.83 15.13 31.83H24.52C25.1 31.83 25.57 31.36 25.57 30.78V29.22C25.57 28.64 25.1 28.17 24.52 28.17Z" fill="#FF8A3D"/>
-<circle cx="33.91" cy="16.17" r="4.43" fill="#FF8A3D" stroke="#1A1E25" stroke-width="1.83"/>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96"><title>Evvect Visual</title><rect width="96" height="96" rx="22" fill="#1a1e25"/><path fill="#2c323c" fill-rule="evenodd" d="M22 0H74A22 22 0 0 1 96 22V74A22 22 0 0 1 74 96H22A22 22 0 0 1 0 74V22A22 22 0 0 1 22 0ZM22 1.75H74A20.25 20.25 0 0 1 94.25 22V74A20.25 20.25 0 0 1 74 94.25H22A20.25 20.25 0 0 1 1.75 74V22A20.25 20.25 0 0 1 22 1.75Z"/><g fill="#d98900"><mask id="ev-visual-m0-0" maskUnits="userSpaceOnUse" x="0" y="0" width="96" height="96"><rect width="96" height="96" fill="#fff"/><path fill="#000" d="M58 30.5A10.75 10.75 0 1 0 79.5 30.5A10.75 10.75 0 1 0 58 30.5Z"/></mask><g mask="url(#ev-visual-m0-0)"><path fill-rule="evenodd" d="M27.5 30.75H64.5A8 8 0 0 1 72.5 38.75V63.75A8 8 0 0 1 64.5 71.75H27.5A8 8 0 0 1 19.5 63.75V38.75A8 8 0 0 1 27.5 30.75ZM27.5 37.25H64.5A1.5 1.5 0 0 1 66 38.75V63.75A1.5 1.5 0 0 1 64.5 65.25H27.5A1.5 1.5 0 0 1 26 63.75V38.75A1.5 1.5 0 0 1 27.5 37.25Z"/></g><rect x="30" y="54.75" width="22" height="6.5" rx="1"/><circle cx="68.75" cy="30.5" r="7"/></g></svg>
