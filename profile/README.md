@@ -85,7 +85,7 @@ Playout feeds the Audio Processor on the same PC. Station Agent carries the fini
 
 We share our screen and take you through a live hour on air. Bring your log and your questions.
 
-**Website:** [evvect.media](https://evvect.media) · **Contact:** [support@evvect.media](mailto:support@evvect.media)
+**Website:** evvect.media (launching soon) · **Contact:** [support@evvect.media](mailto:support@evvect.media)
 
 <br>
 
