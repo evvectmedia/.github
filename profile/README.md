@@ -7,48 +7,48 @@
 
 Evvect Media builds the software a radio station runs on: playout, sound processing, streaming and one place to watch over every studio. Each module works on its own, and they are made to work together, so a station can start with one and add the rest.
 
-Everything that makes the sound runs on your own studio PCs. Broadcast, the server your listeners reach, and Media Control run on Evvect Cloud or on your own server. You choose per module.
+Everything that makes the sound runs on your own studio PCs, so nothing outside the studio can take a station off air. Broadcast, the server your listeners reach, and Media Control run on your own Linux server today. We will run them for you on Evvect Cloud once it opens.
 
 ### The modules
 
 <table>
   <thead>
     <tr>
-      <th></th>
+      <th width="64"></th>
       <th align="left">Module</th>
       <th align="left">Runs on</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/playout.svg" width="48" height="48" alt=""></td>
+      <td width="64"><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/playout.svg" width="48" height="48" alt=""></td>
       <td><b>Evvect Playout</b><br>Plays the station, hour by hour.</td>
       <td>Your studio PCs</td>
     </tr>
     <tr>
-      <td><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/processor.svg" width="48" height="48" alt=""></td>
-      <td><b>Evvect Audio Processor</b><br>The loudness and sound of every stream.</td>
+      <td width="64"><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/processor.svg" width="48" height="48" alt=""></td>
+      <td><b>Evvect Audio Processor</b><br>Sets the loudness and sound of every stream.</td>
       <td>Your studio PCs</td>
     </tr>
     <tr>
-      <td><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/broadcast.svg" width="48" height="48" alt=""></td>
+      <td width="64"><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/visual.svg" width="48" height="48" alt=""></td>
+      <td><b>Evvect Visual</b><br>Puts your station on video, by itself.</td>
+      <td>Your studio PCs, with OBS</td>
+    </tr>
+    <tr>
+      <td width="64"><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/broadcast.svg" width="48" height="48" alt=""></td>
       <td><b>Evvect Broadcast</b><br>The streaming server your listeners reach.</td>
-      <td>Evvect Cloud or your own server</td>
+      <td>Your own Linux server<br>(Evvect Cloud when it opens)</td>
     </tr>
     <tr>
-      <td><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/station-agent.svg" width="48" height="48" alt=""></td>
-      <td><b>Station Agent</b><br>Links each studio PC to your server.</td>
+      <td width="64"><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/station-agent.svg" width="48" height="48" alt=""></td>
+      <td><b>Station Agent</b><br>Links each studio PC to your server. Included with every studio product.</td>
       <td>Your studio PCs</td>
     </tr>
     <tr>
-      <td><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/media-control.svg" width="48" height="48" alt=""></td>
+      <td width="64"><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/media-control.svg" width="48" height="48" alt=""></td>
       <td><b>Evvect Media Control</b><br>Every station and PC on one screen.</td>
-      <td>Evvect Cloud or your own server</td>
-    </tr>
-    <tr>
-      <td><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/visual.svg" width="48" height="48" alt=""></td>
-      <td><b>Evvect Visual</b><br>Puts your show on video, live.</td>
-      <td>Your studio PCs</td>
+      <td>Your own Linux server<br>(Evvect Cloud when it opens)</td>
     </tr>
   </tbody>
 </table>
@@ -57,17 +57,35 @@ Everything that makes the sound runs on your own studio PCs. Broadcast, the serv
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/chain-dark.png">
-  <img alt="Playout feeds the Audio Processor. Station Agent carries the processed sound from each studio PC to Broadcast, which serves your listeners. Visual takes the show to video. Media Control sees every PC through Station Agent." src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/chain-light.png" width="100%">
+  <img alt="Playout feeds the Audio Processor. Station Agent carries the processed sound from each studio PC to Broadcast, which serves your listeners. Visual takes the station to video. Media Control sees every PC through Station Agent." src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/chain-light.png" width="100%">
 </picture>
 
-Playout feeds the Audio Processor on the same PC. Station Agent carries the finished sound to Broadcast and reports each PC's status to Media Control.
+Playout feeds the Audio Processor on the same PC. Station Agent carries the finished sound to Broadcast and reports each PC's status to Media Control. Visual follows Playout and puts the song's own video on screen in time with the air.
+
+### Also on the way
+
+<table>
+  <tbody>
+    <tr>
+      <td width="64"><img src="https://raw.githubusercontent.com/evvectmedia/.github/main/profile/assets/audio.svg" width="48" height="48" alt=""></td>
+      <td><b>Evvect Audio</b><br>A Windows app that routes and mixes game, chat, music and microphone into separate mixes for your headphones and your stream. In development. It is a separate product from the Evvect Audio Processor and is not part of the broadcast chain.</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><b>Evvect Remote</b><br>Control your Evvect machines from outside the studio. In development.</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><b>Evvect Cloud</b><br>We run Broadcast and Media Control for you, on your own domain. In development.</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Book a demo
 
 We share our screen and take you through a live hour on air. Bring your log and your questions.
 
-<!-- Placeholder: put the demo contact address here once the Evvect mailboxes are set up. -->
-**Contact:** the demo address follows at launch.
+**Website:** [evvect.media](https://evvect.media) · **Contact:** [support@evvect.media](mailto:support@evvect.media)
 
 <br>
 

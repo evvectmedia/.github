@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-<title>Evvect Audio Processor</title>
-<rect x="0.5" y="0.5" width="47" height="47" rx="10.5" fill="#1A1E25" stroke="#2C323C"/>
-<g stroke-linecap="butt" stroke-linejoin="miter">
-<path d="M12.52 12.78V35.22H35.48" stroke="#A57BFF" stroke-width="2.61"/>
-<path d="M16.7 31.04L24.52 23.22L34.96 18.52" stroke="#A57BFF" stroke-width="3.39"/>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96"><title>Evvect Audio Processor</title><rect width="96" height="96" rx="22" fill="#1a1e25"/><path fill="#2c323c" fill-rule="evenodd" d="M22 0H74A22 22 0 0 1 96 22V74A22 22 0 0 1 74 96H22A22 22 0 0 1 0 74V22A22 22 0 0 1 22 0ZM22 1.75H74A20.25 20.25 0 0 1 94.25 22V74A20.25 20.25 0 0 1 74 94.25H22A20.25 20.25 0 0 1 1.75 74V22A20.25 20.25 0 0 1 22 1.75Z"/><g fill="#9c59ff"><rect x="24" y="25.5" width="5" height="47.5"/><rect x="24" y="68" width="47.5" height="5"/><path d="M35.298 66.548L50.425 51.421L71.953 40.657L69.047 34.843L46.575 46.079L30.702 61.952Z"/></g></svg>

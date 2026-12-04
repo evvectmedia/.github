@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-<title>Station Agent</title>
-<rect x="0.5" y="0.5" width="47" height="47" rx="10.5" fill="#1A1E25" stroke="#2C323C"/>
-<g stroke-linecap="butt" stroke-linejoin="miter">
-<path d="M20.09 24.98H12.26C11.25 24.98 10.43 25.8 10.43 26.8V30.98C10.43 31.99 11.25 32.8 12.26 32.8H20.09C21.1 32.8 21.91 31.99 21.91 30.98V26.8C21.91 25.8 21.1 24.98 20.09 24.98Z" fill="#B5EA3A"/>
-<path d="M36.26 10.89H27.39C26.67 10.89 26.09 11.48 26.09 12.2V14.54C26.09 15.26 26.67 15.85 27.39 15.85H36.26C36.98 15.85 37.57 15.26 37.57 14.54V12.2C37.57 11.48 36.98 10.89 36.26 10.89Z" fill="#B5EA3A"/>
-<path d="M36.26 17.93H27.39C26.67 17.93 26.09 18.52 26.09 19.24V21.59C26.09 22.31 26.67 22.89 27.39 22.89H36.26C36.98 22.89 37.57 22.31 37.57 21.59V19.24C37.57 18.52 36.98 17.93 36.26 17.93Z" fill="#B5EA3A"/>
-<path d="M13.57 35.93H18.78M21.39 24.98L26.09 20.8" stroke="#B5EA3A" stroke-width="2.35"/>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96"><title>Station Agent</title><rect width="96" height="96" rx="22" fill="#1a1e25"/><path fill="#2c323c" fill-rule="evenodd" d="M22 0H74A22 22 0 0 1 96 22V74A22 22 0 0 1 74 96H22A22 22 0 0 1 0 74V22A22 22 0 0 1 22 0ZM22 1.75H74A20.25 20.25 0 0 1 94.25 22V74A20.25 20.25 0 0 1 74 94.25H22A20.25 20.25 0 0 1 1.75 74V22A20.25 20.25 0 0 1 22 1.75Z"/><g fill="#77ff00"><rect x="52.5" y="23.75" width="23" height="10" rx="2"/><rect x="52.5" y="37.75" width="23" height="10" rx="2"/><rect x="21.75" y="51.5" width="23" height="16" rx="2"/><rect x="27.75" y="70.75" width="11" height="4.25"/><path d="M46.091 53.091L54.591 44.591L51.409 41.409L42.909 49.909Z"/></g></svg>
